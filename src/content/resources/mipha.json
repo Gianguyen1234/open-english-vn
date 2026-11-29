@@ -1,0 +1,9 @@
+{
+  "title": "Mipha",
+  "description": "Learn English from real YouTube videos with human-reviewed subtitles. Tap any word to replay from there, slow the video down, and read a translation and explanations in Vietnamese or 11 other languages.",
+  "url": "https://mipha.ai/vi",
+  "image": "/open-english-vn/images/resources/mipha.webp",
+  "category": "Listening",
+  "tags": ["videos", "youtube", "subtitles", "listening", "vocabulary"],
+  "free": true
+}
