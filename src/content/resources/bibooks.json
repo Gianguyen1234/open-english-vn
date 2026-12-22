@@ -1,0 +1,9 @@
+{
+  "title": "bibooks",
+  "description": "Bilingual audiobooks: each sentence is shown with its translation, both are narrated, and the text follows along with the audio. Includes books that pair English with Vietnamese. Free to read and listen to; paid plans for making your own audiobooks.",
+  "url": "https://bibooks.org/languages/english",
+  "image": "/open-english-vn/images/resources/bibooks.png",
+  "category": "Reading",
+  "tags": ["reading", "listening", "audiobooks", "bilingual"],
+  "free": true
+}
