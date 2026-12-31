@@ -1,0 +1,16 @@
+{
+  "title": "XO English",
+  "description": "Free zero-login audiovisual English corpus indexing 4.94M lines across 29 TV series, 518 films, 6,523 TED talks, and 1,197 classic books with 4-register proof and continuous dialogue clips.",
+  "url": "https://www.xoenglish.com/tools/connected-speech-listening/",
+  "image": "/open-english-vn/images/resources/xo-english.png",
+  "category": "Listening",
+  "tags": [
+    "movies",
+    "tv",
+    "phrases",
+    "connected-speech",
+    "listening",
+    "corpus"
+  ],
+  "free": true
+}
